@@ -8,4 +8,5 @@
 - Select in/around brackets, parens, strings
 
 ## Low priority
+- jump to definition/declaration, find usages (ctags based?)
 - undo tree
