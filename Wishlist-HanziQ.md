@@ -1,0 +1,7 @@
+## High priority
+- Multiple cursors
+- Minimap
+- Fuzzy grep in project (ripgrep)
+- CtrlP/Command-T from vim, smart fuzzy file opener
+- Fast switch header/source
+- Python plugin API
