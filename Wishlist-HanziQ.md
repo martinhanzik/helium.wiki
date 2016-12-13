@@ -7,6 +7,8 @@
 - Plugin API
 - Select in/around brackets, parens, strings
 - Separate keybinds for systems
+- Moving selections up/down(/left/right)
+- Cursor past EOL
 
 ## Low priority
 - jump to definition/declaration, find usages (ctags based?)
