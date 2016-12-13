@@ -6,3 +6,6 @@
 - Fast switch header/source
 - Plugin API
 - Select in/around brackets, parens, strings
+
+## Low priority
+- undo tree
