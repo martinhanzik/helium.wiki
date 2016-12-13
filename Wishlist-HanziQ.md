@@ -7,7 +7,6 @@
 - Plugin API
 - Select in/around brackets, parens, strings
 - Separate keybinds for systems
-- Settings sync (via gist?)
 
 ## Low priority
 - jump to definition/declaration, find usages (ctags based?)
