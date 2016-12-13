@@ -1,0 +1,15 @@
+## High priority
+- Block selection from vim
+- Multicursors
+- Minimap
+- Everything keyboard only
+- Command-T like quick jump to file, supporting line numbers without any separator ("mapcpp44")
+- Plugin API
+- Splits
+- Folds
+- Plugable code completion
+- Nested syntax highlighting (C in a python string, Javascript and CSS in html)
+
+## Low priority
+- Multiple clipboards
+- Terminal in a split
