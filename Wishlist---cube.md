@@ -9,6 +9,7 @@
 - Folds
 - Plugable code completion
 - Nested syntax highlighting (C in a python string, Javascript and CSS in html)
+- Zoom (on ctrl "+" and ctrl "-")
 
 ## Low priority
 - Multiple clipboards
