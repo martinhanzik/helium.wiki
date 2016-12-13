@@ -5,6 +5,7 @@
 - Everything keyboard only
 - Command-T like quick jump to file, supporting line numbers without any separator ("mapcpp44")
 - Plugin API
+- Plugin manager
 - Splits
 - Folds
 - Plugable code completion
