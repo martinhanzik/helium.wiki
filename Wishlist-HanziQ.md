@@ -4,4 +4,5 @@
 - Fuzzy grep in project (ripgrep)
 - CtrlP/Command-T from vim, smart fuzzy file opener
 - Fast switch header/source
-- Python plugin API
+- Plugin API
+- Select in/around brackets, parens, strings
