@@ -12,4 +12,5 @@
 
 ## Low priority
 - jump to definition/declaration, find usages (ctags based?)
+- ctags-based vim-like tagbar
 - undo tree
