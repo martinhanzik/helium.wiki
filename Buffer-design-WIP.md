@@ -54,3 +54,4 @@ This is ofc unsafe as fuck.
 
 * What about styles? Do we want to store them together with text? `u8` style id for every byte of text would work. I have no idea how these will be regenerated, though.
 * Will we want to cache some gui related stuff on lines? These probably shouldn't be tied to the buffer and instead destructively updated after every edit.
+* If we want persistent undo (and I think we do), then the historical snapshots should be saved outside of the buffer structure, in a global, file-backed LRU storage.
