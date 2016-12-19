@@ -11,6 +11,7 @@
 - Plugable code completion
 - Nested syntax highlighting (C in a python string, Javascript and CSS in html)
 - Zoom (on ctrl "+" and ctrl "-")
+- Peristent undo between saves of a file. Also some private mode, where undo steps are not saved
 
 ## Low priority
 - Multiple clipboards
