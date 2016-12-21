@@ -9,12 +9,14 @@ Internally this will be a queue, or a queue-ish graph of snapshots; last snapsho
 
 * Read ops exactly as a snapshot (working on the last one)
 * Write ops -- Creating a new entry in history
-    * Insert at cursor position
-    * Backspace at cursor position
-    * Delete at cursor position
-    * Replace range
+    * Insert at cursor(s) position
+    * Backspace at cursor(s) position
+    * Delete at cursor(s) position
+    * Replace range(s)
     * ? These should be enough to do any other operation fast, right?
 * Get snapshot (how exactly?)
+
+How to do write operations on multiple cursors? Maybe there could be some kind a lock, that stops a new snapshot from being created until it's released. How would this work with COW?
 
 ## Snapshot
 Root of a rope + a timestamp
